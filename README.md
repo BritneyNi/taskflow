@@ -18,7 +18,7 @@ Aplicación full-stack para organizar tareas personales agrupadas por proyecto, 
 
 ## Capturas
 
-*(Agrega aquí 2-3 capturas de pantalla del dashboard y del tablero de tareas, o un GIF corto del flujo de uso. Esto es lo primero que mira un reclutador.)*
+
 
 ## Cómo ejecutar el proyecto localmente
 
